@@ -1,6 +1,6 @@
 # Qiblatayn
 
-> Qiblatayn is a free prayer app for Muslims: accurate prayer times, a qibla compass corrected to true north, and the adhan, in ten languages. It works offline, and the user's location never leaves the phone. Android (Google Play) now; iPhone and Apple Watch coming.
+> Qiblatayn is a free prayer app for Muslims: accurate prayer times, a qibla compass corrected to true north, and the adhan, in ten languages. It works offline, and the user's location never leaves the phone. On Android (Google Play) and iPhone (App Store), with an Apple Watch app.
 
 ## What it does
 - Prayer times by 12 calculation methods (MWL, Umm al-Qura, Egyptian, Karachi, ISNA, Diyanet, Tehran, Dubai, Qatar, Kuwait, Singapore, Moonsighting), standard or Hanafi Asr, high-latitude rules, a minute offset per prayer, any day's times, shown on the chosen city's own clock.
